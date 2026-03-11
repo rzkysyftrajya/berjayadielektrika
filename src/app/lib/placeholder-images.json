@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-industrial",
+      "description": "Industrial electrical panel with complex wiring",
+      "imageUrl": "https://picsum.photos/seed/elec1/1200/800",
+      "imageHint": "industrial electrical panel"
+    },
+    {
+      "id": "project-factory",
+      "description": "Factory electrical installation work",
+      "imageUrl": "https://picsum.photos/seed/elec2/800/600",
+      "imageHint": "factory installation"
+    },
+    {
+      "id": "project-panel",
+      "description": "Modern industrial control panel setup",
+      "imageUrl": "https://picsum.photos/seed/elec3/800/600",
+      "imageHint": "control panel"
+    },
+    {
+      "id": "project-instrumentation",
+      "description": "Precision instrumentation control system",
+      "imageUrl": "https://picsum.photos/seed/elec4/800/600",
+      "imageHint": "instrumentation system"
+    },
+    {
+      "id": "about-engineer",
+      "description": "Professional engineer at work site",
+      "imageUrl": "https://picsum.photos/seed/elec5/800/600",
+      "imageHint": "electrical engineer"
+    },
+    {
+      "id": "team-lead",
+      "description": "Portrait of Ir Roby Yetsun Jaya",
+      "imageUrl": "https://picsum.photos/seed/elec6/400/500",
+      "imageHint": "professional man portrait"
+    }
+  ]
+}
